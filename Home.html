@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>BenFaiz Medical Center</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+	<header class="O">
+		<h1 align="center"><img src="L.jpg" height="200px" width="200px"></h1>
+		<h1  class="Link">&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;
+		<a href="Home.html">Home</a> 
+		<a href="Service.html" >Our Services </a>
+		<a href="Staff.html">Doctors & Staff</a>
+		<a href="Contact_us.html">Contact Us</a>
+
+
+		 </h1>
+	</header>
+	<br>
+	<br>
+	<main>
+		 <img id="slideshow-img" src="h.jpg" alt="Slideshow Image" style="width:100%; height:600px;">
+		<script>
+			const images = [
+        "h.jpg", 
+        "P.jpg", 
+        "C.jpg",
+        "N.jpg",
+        "A.jpg"
+    ];
+
+    let currentIndex = 0;
+    const imageElement = document.getElementById('slideshow-img');
+    const intervalTime = 3000; 
+
+    function changeImage() {
+        imageElement.src = images[currentIndex];
+        currentIndex = (currentIndex + 1) % images.length;
+    }
+
+    setInterval(changeImage, intervalTime);
+    changeImage();
+		</script>
+		<h1>Background Information</h1>
+		<p>BenFaiz Medical center was founded in 2018 by Dr Faizo and Dr Ben to Provide Specialised, accessible Medical care to thier community. The center quickly grew due to its focus on passionate, patient to first service and high quality outcomes. Today, BenFaiz Medical Centre is a trusted, Comprehensive Health Care Institition, realizing the founders original vision.</p>
+
+		<section class="A">
+			<div class="B">
+				<div class="C">
+				<h2>Our Services</h2>
+				<h3> <img src="G.jpg" height="10%" width="10%"> General Practice  </h3>
+				<h3>  <img src="child.jpg" height="10%" width="10%"> Pediatric Care </h3>
+				<h3>  <img src="Ambu.jpg" height="10%" width="10%"> Emergency Care</h3>
+			</div>
+
+			<div class="C">
+				<h2>Our Vision</h2>
+				<p> To establish a premier, Community-focused Medical center dedicted to delivering high-quality, accessible and compassionate health care services.
+			</div>
+			<div class="C">
+				<h2>Our mission</h2>
+				<p>
+					To bridge the gap in specialised medical services within the region by focusing on patient centered care, Modern diagonostics and community health initiatives.
+				</p>
+			</div>
+		</div>
+		</section>
+		<section class="D">
+		<h1 align="center"> Schedule Your Appointment Today !</h1><br>
+		<button class="E">Book Now</button>
+	    </section>
+	    <section>
+		<button class="E"> Apply for Referral</button>
+	    </section>
+		
+	</main>
+	<footer>
+		<h3> <a href="https://www.x.com/BenFaizMedicalCenterUg"><img src="x.jpg" height ="40px" width="40px"></a> &nbsp;
+				<a href="https://www.facebook.com/BMCUg"><img src="f.png" height="40px" width="40px"></a> &nbsp; 
+				<a href="https://www.instagram.com/BenFaizMedicalCenterUg"><img src="i.jpg" height ="40px" width="60px"></a>
+				<h3 align="center"> &copy; 2025 All rights reserved|BenFaiz Medical Center </h3>
+	</footer>
+
+</body>
+</html>
